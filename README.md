@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: กิตตินันท์ กันทาวงค์
+# STUDENT ID: 690610743
